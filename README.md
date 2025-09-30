@@ -64,6 +64,6 @@
     
     pillow
   
-  numpy
-  
-  mysql-connector-python
+    numpy
+      
+    mysql-connector-python
